@@ -614,9 +614,9 @@ RUN \
 # bump: libshine after cd build && ./hashupdate Dockerfile LIBSHINE $LATEST
 # bump: libshine link "CHANGELOG" https://github.com/toots/shine/blob/master/ChangeLog
 # bump: libshine link "Source diff $CURRENT..$LATEST" https://github.com/toots/shine/compare/$CURRENT..$LATEST
-ARG LIBSHINE_VERSION=3.1.1
+ARG LIBSHINE_VERSION=4.0.1
 ARG LIBSHINE_URL="https://github.com/toots/shine/releases/download/$LIBSHINE_VERSION/shine-$LIBSHINE_VERSION.tar.gz"
-ARG LIBSHINE_SHA256=58e61e70128cf73f88635db495bfc17f0dde3ce9c9ac070d505a0cd75b93d384
+ARG LIBSHINE_SHA256=0019dfc4b32d63c1392aa264aed2253c1e0c2fb09216f8e2cc269bbfb8bb49b5
 RUN \
   wget $WGET_OPTS -O libshine.tar.gz "$LIBSHINE_URL" && \
   echo "$LIBSHINE_SHA256  libshine.tar.gz" | sha256sum -c - && \
